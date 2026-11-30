@@ -7,6 +7,8 @@ metadata:
     "team": navno
 spec:
   port: 3000
+  ingresses:
+    - https://nav-dekoratoren-status.ansatt.nav.no
   env:
     - name: DECORATOR_ENV
       value: prod

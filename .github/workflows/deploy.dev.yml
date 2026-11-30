@@ -6,7 +6,7 @@ jobs:
     uses: navikt/navno-ci/.github/workflows/node-build.yml@v1
     permissions: { contents: read, id-token: write }
     with:
-      team: personbruker
+      team: navno
       image-suffix: dev
       # The Dockerfile copies the Next.js standalone output, which has its own node_modules.
       prune-remove: ''

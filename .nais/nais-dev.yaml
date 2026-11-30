@@ -2,13 +2,11 @@ apiVersion: "nais.io/v1alpha1"
 kind: "Application"
 metadata:
   name: nav-dekoratoren-status
-  namespace: personbruker
+  namespace: navno
   labels:
-    "team": personbruker
+    "team": navno
 spec:
   port: 3000
-  ingresses:
-    - https://nav-dekoratoren-status.ansatt.dev.nav.no
   env:
     - name: DECORATOR_ENV
       value: dev

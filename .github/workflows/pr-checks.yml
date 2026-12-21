@@ -12,7 +12,7 @@ jobs:
     uses: navikt/navno-ci/.github/workflows/node-build.yml@v1
     with:
       push-image: false
-      team: personbruker
+      team: navno
       # The build has already run, so call Playwright directly rather than `pnpm test:e2e`.
       playwright: pnpm exec playwright test
     secrets: inherit

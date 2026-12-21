@@ -61,7 +61,7 @@ export const csrDecoratorTransport = isLocalDecorator
   : "offentlig dev-ingress";
 
 export const ssrUtenModulerUrl = kjorerINais
-  ? "http://nav-dekoratoren.personbruker/ssr"
+  ? "http://nav-dekoratoren.navno/ssr"
   : `${directDecoratorOrigin}/ssr`;
 
 export function buildPublicDecoratorUrl(
